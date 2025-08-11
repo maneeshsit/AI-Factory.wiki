@@ -7,7 +7,7 @@ To enhance popular open-source AI tools—like run:ai—to natively support AI w
 Many open-source AI platforms and workflows lack streamlined support for AI acceleration via PCIe-connected hardware, limiting performance and flexibility for modern hardware setups.
 
 ## Proposed Solution
-Extend codebases of tools such as run:ai (and similar FOSS projects) to integrate with PCIe-based AI accelerator cards, providing both efficient inference and training capabilities through hardware-level enhancements.
+Extend codebases of tools such as run:ai (and similar FOSS projects) to integrate with PCIe-based AI accelerator cards, providing both efficient inference and training capabilities through hardware and software level enhancements, leveraging NIST's AI Risk Management Framework.
 
 ## Value Proposition
 Hardware-agnostic compatibility: Leverages rapid communication via PCIe to improve performance across various AI card platforms. Open ecosystem enhancement: Enriches popular ML tools to support cutting-edge AI accelerator integration, benefiting the broader community.
