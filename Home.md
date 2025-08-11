@@ -13,7 +13,7 @@ Extend codebases of tools such as run:ai (and similar FOSS projects) to integrat
 Hardware-agnostic compatibility: Leverages rapid communication via PCIe to improve performance across various AI card platforms. Open ecosystem enhancement: Enriches popular ML tools to support cutting-edge AI accelerator integration, benefiting the broader community.
 
 ## Implementation Plan
-Identify candidate tools (e.g., run:ai, MPI-based frameworks) for PCIe integration. Design new modules or adapters that bridge existing workflows to PCIe accelerator APIs. Prototype with representative workloads (inference and training). Test performance and compatibility across different accelerator cards. Document integration steps and best practices for end users.
+Identify candidate tools (e.g., run:ai, drivers, MPI-based frameworks) for PCIe integration. Design new modules or adapters that bridge existing workflows to PCIe accelerator APIs. Prototype with representative workloads (inference and training). Test performance and compatibility across different accelerator cards. Document integration steps and best practices for end users.
 
 ## Budget Estimates
 Typical resource breakdowns will include: Development hours for adapter design and coding Testing infrastructure (access to various PCIe accelerator hardware) Documentation and community support time
