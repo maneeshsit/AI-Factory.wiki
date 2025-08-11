@@ -13,21 +13,36 @@ Extend codebases of tools such as run:ai (and similar FOSS projects) to integrat
 Hardware-agnostic compatibility: Leverages rapid communication via PCIe to improve performance across various AI card platforms. Open ecosystem enhancement: Enriches popular ML tools to support cutting-edge AI accelerator integration, benefiting the broader community.
 
 ## Implementation Plan
-Identify candidate tools (e.g., run:ai, drivers, MPI-based frameworks) for PCIe integration. Design new modules or adapters that bridge existing workflows to PCIe accelerator APIs. Prototype with representative workloads (inference and training). Test performance and compatibility across different accelerator cards. Document integration steps and best practices for end users.
+* Identify candidate tools (e.g., run:ai, drivers, MPI-based frameworks) for PCIe integration. 
+* Design new modules or adapters that bridge existing workflows to PCIe accelerator APIs. 
+* Prototype with representative workloads (inference and training). Test performance and compatibility across different accelerator cards. 
+* Document integration steps and best practices for end users.
 
 ## Budget Estimates
 Typical resource breakdowns will include: Development hours for adapter design and coding Testing infrastructure (access to various PCIe accelerator hardware) Documentation and community support time
 
 ## Risks and Mitigation
-Hardware diversity: PCIe AI cards differ in interface and requirements. Mitigation: Start with a few mainstream accelerator models. Complex integrations: Code modifications may introduce instability. Mitigation: Employ rigorous testing and modular architecture. Project scope creep: Too many tool integrations could dilute focus. Mitigation: Prioritize integration targets based on impact and feasibility.
+* Hardware diversity: PCIe AI cards differ in interface and requirements. 
+* Mitigation: Start with a few mainstream accelerator models. 
+* Complex integrations: Code modifications may introduce instability. 
+* Mitigation: Employ rigorous testing and modular architecture. Project scope creep: Too many tool integrations could dilute focus. 
+* Mitigation: Prioritize integration targets based on impact and feasibility.
 
 ## Success Metrics
-Number of AI frameworks successfully extended for PCIe. Performance gains in inference/training benchmarks. Adoption by open-source communities (stars, forks, contributions). Positive feedback from early adopters.
+* Number of AI frameworks successfully extended for PCIe. 
+* Performance gains in inference/training benchmarks. 
+* Adoption by open-source communities (stars, forks, contributions). 
+* Positive feedback from early adopters.
 
 ## Next Steps
-Define supported PCIe accelerator platforms and target AI frameworks. 
-Create a development roadmap and prioritize integration effort. 
-Develop initial proof-of-concept adapter for one combination (e.g., run:ai + a specific card). Build out benchmarking suite for performance validation. Expand documentation and encourage community contributions.
+* Define supported PCIe accelerator platforms and target AI frameworks. 
+* Create a development roadmap and prioritize integration effort. 
+* Develop initial proof-of-concept adapter for one combination (e.g., run:ai + a specific card). Build out benchmarking suite for performance validation. 
+* Expand documentation and encourage community contributions.
 
 ## Appendices
-Languages used: Python and others, Related topics/tags: cuda, k8s, k3s, mpi4py, runai, cxl, onnxoptimizer, vllm, opentelemetry-ebpf-profiler, mpio, distro, cxl-mem, photonics-computing, llamacpp, llm-d, paxos-cluster, onnxoptimizer and others External reference: Links to Medium article comparing AI/ML hardware performance and DIY AI Hardware https://medium.com/@maneeshsharma_68969/comparing-performance-of-ai-ml-hardware-a0d18cf657a0 https://medium.com/@maneeshsharma_68969/diy-ai-infrastructure-a7a1ecf8d688
+* Languages used: Python, C/C++ and others
+* Related topics/tags: cuda, k8s, k3s, mpi4py, runai, cxl, onnxoptimizer, vllm, opentelemetry-ebpf-profiler, mpio, distro, cxl-mem, photonics-computing, llamacpp, llm-d, paxos-cluster, onnxoptimizer and others 
+* External reference: Links to Medium article comparing AI/ML hardware performance and DIY AI Hardware 
+1. https://medium.com/@maneeshsharma_68969/comparing-performance-of-ai-ml-hardware-a0d18cf657a0 
+2. https://medium.com/@maneeshsharma_68969/diy-ai-infrastructure-a7a1ecf8d688
