@@ -1,7 +1,7 @@
 Welcome to the PCIe wiki!
 
 # Objective
-This project enhances popular open-source AI tools—like run:ai—to natively support AI workloads that run on PCIe-attached accelerator cards, enabling both inference and training scenarios allowing users to build their AI factories.
+This project enhances popular open-source AI tools—like run:ai—to natively support AI workloads that run on PCIe-attached accelerator cards, enabling both inference and training scenarios allowing users to build their AI accelerator hardware-agnostic AI factories.
 
 ## Problem Statement
 Many open-source AI platforms and workflows lack streamlined support for AI acceleration via PCIe-connected hardware, limiting performance and flexibility for modern hardware setups.
