@@ -31,8 +31,10 @@ Typical resource breakdowns will include:
 * Hardware diversity: PCIe AI cards differ in interface and requirements. 
 * Mitigation: Start with a few mainstream accelerator models. 
 * Complex integrations: Code modifications may introduce instability. 
-* Mitigation: Employ rigorous testing and modular architecture. Project scope creep: Too many tool integrations could dilute focus. 
+* Mitigation: Employ rigorous testing and modular architecture. 
+* Project scope creep: Too many tool integrations could dilute focus. 
 * Mitigation: Prioritize integration targets based on impact and feasibility.
+* NIST AI Risk Management, and TRiSM Framework.
 
 ## Success Metrics
 * Number of AI frameworks successfully extended for PCIe. 
