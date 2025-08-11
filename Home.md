@@ -17,7 +17,7 @@ Extend codebases of tools such as run:ai (and similar FOSS projects) to integrat
 * Identify candidate tools (e.g., run:ai, drivers, MPI-based frameworks) for PCIe integration. 
 * Design new modules or adapters that bridge existing workflows to PCIe accelerator APIs. 
 * Prototype with representative workloads (inference and training). Test performance and compatibility across different accelerator cards. 
-* Document integration steps and best practices for end users.
+* Document integration steps and best practices for end users with monitoring and Observability features.
 
 ## Budget Estimates
 Typical resource breakdowns will include: 
