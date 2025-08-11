@@ -25,7 +25,9 @@ Hardware diversity: PCIe AI cards differ in interface and requirements. Mitigati
 Number of AI frameworks successfully extended for PCIe. Performance gains in inference/training benchmarks. Adoption by open-source communities (stars, forks, contributions). Positive feedback from early adopters.
 
 ## Next Steps
-Define supported PCIe accelerator platforms and target AI frameworks. Create a development roadmap and prioritize integration effort. Develop initial proof-of-concept adapter for one combination (e.g., run:ai + a specific card). Build out benchmarking suite for performance validation. Expand documentation and encourage community contributions.
+Define supported PCIe accelerator platforms and target AI frameworks. 
+Create a development roadmap and prioritize integration effort. 
+Develop initial proof-of-concept adapter for one combination (e.g., run:ai + a specific card). Build out benchmarking suite for performance validation. Expand documentation and encourage community contributions.
 
 ## Appendices
 Languages used: Python and others, Related topics/tags: cuda, k8s, k3s, mpi4py, runai, cxl, onnxoptimizer, vllm, opentelemetry-ebpf-profiler, mpio, distro, cxl-mem, photonics-computing, llamacpp, llm-d, paxos-cluster, onnxoptimizer and others External reference: Link to Medium article comparing AI/ML hardware performance (featured in repo) https://medium.com/@maneeshsharma_68969/comparing-performance-of-ai-ml-hardware-a0d18cf657a0 https://medium.com/@maneeshsharma_68969/diy-ai-infrastructure-a7a1ecf8d688
