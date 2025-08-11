@@ -20,7 +20,7 @@ Extend codebases of tools such as run:ai (and similar FOSS projects) to integrat
 * Document integration steps and best practices for end users.
 
 ## Budget Estimates
-* Typical resource breakdowns will include: 
+Typical resource breakdowns will include: 
 * Development hours for adapter design and coding 
 * Testing infrastructure (access to various PCIe accelerator hardware) 
 * Documentation and community support time
