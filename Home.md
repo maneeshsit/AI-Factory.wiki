@@ -12,6 +12,7 @@ Extend codebases of tools such as run:ai (and similar FOSS projects) to integrat
 ## Value Proposition
 * Hardware-agnostic compatibility: Leverages rapid communication via PCIe to improve performance across various AI card platforms. 
 * Open ecosystem enhancement: Enriches popular ML tools to support cutting-edge AI accelerator integration, benefiting the broader community.
+* Empowers users to build their own AI accelerator hardware-agnostic AI Platforms.
 
 ## Implementation Plan
 * Identify candidate tools (e.g., run:ai, drivers, MPI-based frameworks) for PCIe integration. 
