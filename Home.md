@@ -10,7 +10,8 @@ Many open-source AI platforms and workflows lack streamlined support for AI acce
 Extend codebases of tools such as run:ai (and similar FOSS projects) to integrate with PCIe-based AI accelerator cards, providing both efficient inference and training capabilities through hardware and software level enhancements, leveraging NIST's AI Risk Management Framework.
 
 ## Value Proposition
-Hardware-agnostic compatibility: Leverages rapid communication via PCIe to improve performance across various AI card platforms. Open ecosystem enhancement: Enriches popular ML tools to support cutting-edge AI accelerator integration, benefiting the broader community.
+* Hardware-agnostic compatibility: Leverages rapid communication via PCIe to improve performance across various AI card platforms. 
+* Open ecosystem enhancement: Enriches popular ML tools to support cutting-edge AI accelerator integration, benefiting the broader community.
 
 ## Implementation Plan
 * Identify candidate tools (e.g., run:ai, drivers, MPI-based frameworks) for PCIe integration. 
@@ -19,7 +20,10 @@ Hardware-agnostic compatibility: Leverages rapid communication via PCIe to impro
 * Document integration steps and best practices for end users.
 
 ## Budget Estimates
-Typical resource breakdowns will include: Development hours for adapter design and coding Testing infrastructure (access to various PCIe accelerator hardware) Documentation and community support time
+* Typical resource breakdowns will include: 
+* Development hours for adapter design and coding 
+* Testing infrastructure (access to various PCIe accelerator hardware) 
+* Documentation and community support time
 
 ## Risks and Mitigation
 * Hardware diversity: PCIe AI cards differ in interface and requirements. 
