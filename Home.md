@@ -54,3 +54,5 @@ Typical resource breakdowns will include:
 * External reference: Links to Medium article comparing AI/ML hardware performance and DIY AI Hardware 
 1. https://medium.com/@maneeshsharma_68969/comparing-performance-of-ai-ml-hardware-a0d18cf657a0 
 2. https://medium.com/@maneeshsharma_68969/diy-ai-infrastructure-a7a1ecf8d688
+
+<img width="1096" height="355" alt="image" src="https://github.com/user-attachments/assets/ad759520-4ec0-4405-a69f-4f1ef7830eb3" />
