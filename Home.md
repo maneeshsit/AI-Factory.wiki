@@ -55,5 +55,8 @@ Typical resource breakdowns will include:
 1. https://medium.com/@maneeshsharma_68969/comparing-performance-of-ai-ml-hardware-a0d18cf657a0 
 2. https://medium.com/@maneeshsharma_68969/diy-ai-infrastructure-a7a1ecf8d688
 3. https://gradient.network/[parallax.pdf](https://gradient.network/parallax.pdf)
+4. https://arxiv.org/abs/2209.01188
+5. https://arxiv.org/abs/2509.26182
+6. https://arxiv.org/abs/2309.06180
 
 <img width="1096" height="355" alt="image" src="https://github.com/user-attachments/assets/ad759520-4ec0-4405-a69f-4f1ef7830eb3" />
