@@ -58,5 +58,6 @@ Typical resource breakdowns will include:
 4. https://arxiv.org/abs/2209.01188
 5. https://arxiv.org/abs/2509.26182
 6. https://arxiv.org/abs/2309.06180
+7. https://arxiv.org/abs/1706.01160
 
 <img width="1096" height="355" alt="image" src="https://github.com/user-attachments/assets/ad759520-4ec0-4405-a69f-4f1ef7830eb3" />
