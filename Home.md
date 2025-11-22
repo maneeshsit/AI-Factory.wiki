@@ -64,5 +64,7 @@ Typical resource breakdowns will include:
 8. https://docs.nvidia.com/deeplearning/triton-inference-server/user-guide/docs/index.html
 9. https://www.jeffgeerling.com/blog/2025/all-intel-gpus-run-on-raspberry-pi-and-risc-v
 10. https://developer.nvidia.com/dcgm
+11. https://docs.ray.io/en/latest/cluster/getting-started.html
+
 
 <img width="1096" height="355" alt="image" src="https://github.com/user-attachments/assets/ad759520-4ec0-4405-a69f-4f1ef7830eb3" />
