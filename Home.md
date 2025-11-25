@@ -67,5 +67,6 @@ Typical resource breakdowns will include:
 11. https://docs.ray.io/en/latest/cluster/getting-started.html
 12. https://github.com/NVIDIA/TensorRT
 13. https://catalog.ngc.nvidia.com/
+14. https://www.amd.com/content/dam/amd/en/documents/pensando-technical-docs/product-briefs/[pollara-product-brief.pdf](https://www.amd.com/content/dam/amd/en/documents/pensando-technical-docs/product-briefs/pollara-product-brief.pdf)
 
 <img width="1096" height="355" alt="image" src="https://github.com/user-attachments/assets/ad759520-4ec0-4405-a69f-4f1ef7830eb3" />
