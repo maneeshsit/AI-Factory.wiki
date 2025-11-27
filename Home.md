@@ -52,7 +52,7 @@ Typical resource breakdowns will include:
 
 ## Appendices
 * Languages used: Python, C/C++ and others
-* Related topics/tags: cuda, k8s, k3s, mpi4py, runai, cxl, onnxoptimizer, vllm, opentelemetry-ebpf-profiler, mpio, DisTrO, cxl-mem, photonics-computing, llamacpp, llm-d, paxos-cluster, onnxoptimizer, Triton, TensorRT, Petals, parallax, SGLang, ray and others 
+* Related topics/tags: cuda, k8s, k3s, mpi4py, runai, cxl, onnxoptimizer, vllm, opentelemetry-ebpf-profiler, mpio, DisTrO, cxl-mem, photonics-computing, llamacpp, llm-d, paxos-cluster, onnxoptimizer, Triton, TensorRT, Petals, Parallax, SGLang, ray and others 
 * External reference: Links to Medium article comparing AI/ML hardware performance and DIY AI Hardware 
 1. https://medium.com/@maneeshsharma_68969/comparing-performance-of-ai-ml-hardware-a0d18cf657a0 
 2. https://medium.com/@maneeshsharma_68969/diy-ai-infrastructure-a7a1ecf8d688
