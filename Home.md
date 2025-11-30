@@ -69,6 +69,7 @@ Typical resource breakdowns will include:
 13. https://catalog.ngc.nvidia.com/
 14. https://www.amd.com/content/dam/amd/en/documents/pensando-technical-docs/product-briefs/[pollara-product-brief.pdf](https://www.amd.com/content/dam/amd/en/documents/pensando-technical-docs/product-briefs/pollara-product-brief.pdf)
 15. https://www.gigabyte.com/PC-Accessory/AI-TOP-CXL-R5X4
-16. https://falcon-sign.info/falcon.pdf
+16. https://csrc.nist.gov/projects/post-quantum-cryptography
+17. https://falcon-sign.info/falcon.pdf
 
 <img width="1096" height="355" alt="image" src="https://github.com/user-attachments/assets/ad759520-4ec0-4405-a69f-4f1ef7830eb3" />
