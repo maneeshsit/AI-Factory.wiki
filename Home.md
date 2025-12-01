@@ -73,5 +73,6 @@ Typical resource breakdowns will include:
 17. https://falcon-sign.info/falcon.pdf
 18. https://cdi.liqid.com/hubfs/Liqid-CXL%20HBA-102725.pdf
 19. https://cdi.liqid.com/hubfs/Liqid-CXL%202.0%20Fabric_072125.pdf
+20. https://www.broadcom.com/products/ethernet-connectivity/network-adapters/n1800go
 
 <img width="1096" height="355" alt="image" src="https://github.com/user-attachments/assets/ad759520-4ec0-4405-a69f-4f1ef7830eb3" />
