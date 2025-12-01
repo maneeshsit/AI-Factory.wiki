@@ -71,5 +71,7 @@ Typical resource breakdowns will include:
 15. https://www.gigabyte.com/PC-Accessory/AI-TOP-CXL-R5X4
 16. https://csrc.nist.gov/projects/post-quantum-cryptography
 17. https://falcon-sign.info/falcon.pdf
+18. https://cdi.liqid.com/hubfs/Liqid-CXL%20HBA-102725.pdf
+19. https://cdi.liqid.com/hubfs/Liqid-CXL%202.0%20Fabric_072125.pdf
 
 <img width="1096" height="355" alt="image" src="https://github.com/user-attachments/assets/ad759520-4ec0-4405-a69f-4f1ef7830eb3" />
