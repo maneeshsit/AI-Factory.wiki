@@ -56,7 +56,7 @@ Typical resource breakdowns will include:
 * External reference: Links to Medium article comparing AI/ML hardware performance and DIY AI Hardware 
 1. https://medium.com/@maneeshsharma_68969/comparing-performance-of-ai-ml-hardware-a0d18cf657a0 
 2. https://medium.com/@maneeshsharma_68969/diy-ai-infrastructure-a7a1ecf8d688
-3. https://gradient.network/[parallax.pdf](https://gradient.network/parallax.pdf)
+3. https://gradient.network/parallax.pdf
 4. https://arxiv.org/abs/2209.01188
 5. https://arxiv.org/abs/2509.26182
 6. https://arxiv.org/abs/2309.06180
