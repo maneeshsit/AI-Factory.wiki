@@ -67,7 +67,7 @@ Typical resource breakdowns will include:
 11. https://docs.ray.io/en/latest/cluster/getting-started.html
 12. https://github.com/NVIDIA/TensorRT
 13. https://catalog.ngc.nvidia.com/
-14. https://www.amd.com/content/dam/amd/en/documents/pensando-technical-docs/product-briefs/[pollara-product-brief.pdf](https://www.amd.com/content/dam/amd/en/documents/pensando-technical-docs/product-briefs/pollara-product-brief.pdf)
+14. https://www.amd.com/content/dam/amd/en/documents/pensando-technical-docs/product-briefs
 15. https://www.gigabyte.com/PC-Accessory/AI-TOP-CXL-R5X4
 16. https://csrc.nist.gov/projects/post-quantum-cryptography
 17. https://falcon-sign.info/falcon.pdf
