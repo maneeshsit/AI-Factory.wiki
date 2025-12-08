@@ -77,5 +77,6 @@ Typical resource breakdowns will include:
 21. https://arxiv.org/pdf/2511.15950
 22. https://www.qualcomm.com/news/releases/2025/10/qualcomm-unveils-ai200-and-ai250-redefining-rack-scale-data-cent
 23. https://www.mobilint.com/aries/mla100
+24. https://www.qualcomm.com/internet-of-things/solutions/ai-on-prem-appliance
 
 <img width="1096" height="355" alt="image" src="https://github.com/user-attachments/assets/ad759520-4ec0-4405-a69f-4f1ef7830eb3" />
