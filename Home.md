@@ -79,5 +79,6 @@ Typical resource breakdowns will include:
 23. https://www.mobilint.com/aries/mla100
 24. https://www.qualcomm.com/internet-of-things/solutions/ai-on-prem-appliance
 25. https://www.qualcomm.com/developer/software/qualcomm-ai-inference-suite
+26. https://www.qualcomm.com/content/dam/qcomm-martech/dm-assets/documents/Prod_Brief_QCOM_Cloud_AI_100_Ultra.pdf
 
 <img width="1096" height="355" alt="image" src="https://github.com/user-attachments/assets/ad759520-4ec0-4405-a69f-4f1ef7830eb3" />
