@@ -83,5 +83,6 @@ Typical resource breakdowns will include:
 27. https://aaif.io/
 28. https://arxiv.org/pdf/2503.01861v3
 29. https://huggingface.co/blog/ibm-research/cuga-on-hugging-face
+30. https://github.com/exo-explore/exo
 
 <img width="1096" height="355" alt="image" src="https://github.com/user-attachments/assets/ad759520-4ec0-4405-a69f-4f1ef7830eb3" />
