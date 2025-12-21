@@ -81,9 +81,10 @@ Typical resource breakdowns will include:
 25. https://www.qualcomm.com/developer/software/qualcomm-ai-inference-suite
 26. https://www.qualcomm.com/content/dam/qcomm-martech/dm-assets/documents/Prod_Brief_QCOM_Cloud_AI_100_Ultra.pdf
 27. https://store.axelera.ai/products/metis-pcie-card-unmatched-performance-for-edge-ai-applications
-28. https://github.com/exo-explore/exo
-29. https://arxiv.org/pdf/2503.01861v3
-30. https://huggingface.co/blog/ibm-research/cuga-on-hugging-face
-31. https://aaif.io/
+28. https://www.gigabyte.com/Motherboard/TRX50-AERO-D-rev-12
+29. https://github.com/exo-explore/exo
+30. https://arxiv.org/pdf/2503.01861v3
+31. https://huggingface.co/blog/ibm-research/cuga-on-hugging-face
+32. https://aaif.io/
 
 <img width="1096" height="355" alt="image" src="https://github.com/user-attachments/assets/ad759520-4ec0-4405-a69f-4f1ef7830eb3" />
