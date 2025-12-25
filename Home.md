@@ -87,5 +87,6 @@ Typical resource breakdowns will include:
 31. https://huggingface.co/blog/ibm-research/cuga-on-hugging-face
 32. https://huggingface.co/collections/nvidia/nvidia-nemotron-v3
 33. https://aaif.io/
+34. https://github.com/ml-explore/mlx
 
 <img width="1096" height="355" alt="image" src="https://github.com/user-attachments/assets/ad759520-4ec0-4405-a69f-4f1ef7830eb3" />
