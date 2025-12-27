@@ -88,5 +88,6 @@ Typical resource breakdowns will include:
 32. https://huggingface.co/collections/nvidia/nvidia-nemotron-v3
 33. https://aaif.io/
 34. https://github.com/ml-explore/mlx
+35. https://mikrotik.com/product/ccr2004_1g_2xs_pcie
 
 <img width="1096" height="355" alt="image" src="https://github.com/user-attachments/assets/ad759520-4ec0-4405-a69f-4f1ef7830eb3" />
