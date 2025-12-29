@@ -87,7 +87,9 @@ Typical resource breakdowns will include:
 31. https://huggingface.co/blog/ibm-research/cuga-on-hugging-face
 32. https://huggingface.co/collections/nvidia/nvidia-nemotron-v3
 33. https://mikrotik.com/product/ccr2004_1g_2xs_pcie
-34. https://github.com/ml-explore/mlx
-35. https://aaif.io/
+34. https://www.asus.com/networking-iot-servers/wired-networking/all-series/xg-c100c/
+35. https://www.tp-link.com/in/home-networking/pci-adapter/tx401/
+36. https://github.com/ml-explore/mlx
+37. https://aaif.io/
 
 <img width="1096" height="355" alt="image" src="https://github.com/user-attachments/assets/ad759520-4ec0-4405-a69f-4f1ef7830eb3" />
