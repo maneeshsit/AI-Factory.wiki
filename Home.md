@@ -91,5 +91,6 @@ Typical resource breakdowns will include:
 35. https://www.tp-link.com/in/home-networking/pci-adapter/tx401/
 36. https://github.com/ml-explore/mlx
 37. https://aaif.io/
+38. https://www.kolosal.ai/
 
 <img width="1096" height="355" alt="image" src="https://github.com/user-attachments/assets/ad759520-4ec0-4405-a69f-4f1ef7830eb3" />
