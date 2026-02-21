@@ -95,5 +95,6 @@ Typical resource breakdowns will include:
 39. https://www.foundrylocal.ai/models
 40. https://plugable.com/blogs/news/plugable-introduces-tbt5-ai-at-ces-secure-local-ai-powered-by-thunderbolt-5
 41. https://market.cephalon.ai/aigc
+42. https://www.marvell.com/blogs/5x-more-queries-per-second-cxl-compute-accelerators-for-ai.html
 
 <img width="1096" height="355" alt="image" src="https://github.com/user-attachments/assets/ad759520-4ec0-4405-a69f-4f1ef7830eb3" />
