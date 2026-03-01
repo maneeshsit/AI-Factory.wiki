@@ -100,5 +100,5 @@ Typical resource breakdowns will include:
 44. https://www.opencompute.org/ai-marketplace/products/528/nvidia-connectx-7-nic-single-port-400gbs-ocp-30
 45. https://openclaw.ai/
 46. https://github.com/Gen-Verse/OpenClaw-RL
-
+47. https://picoclaw.ai/
 <img width="1096" height="355" alt="image" src="https://github.com/user-attachments/assets/ad759520-4ec0-4405-a69f-4f1ef7830eb3" />
