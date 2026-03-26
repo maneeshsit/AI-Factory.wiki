@@ -104,5 +104,6 @@ Typical resource breakdowns will include:
 48. https://github.com/NemoClaw/
 49. https://hydrahost.com/
 50. https://canonical.com/maas
+51. https://docs.openstack.org/ironic/latest/
 
 <img width="1096" height="355" alt="image" src="https://github.com/user-attachments/assets/ad759520-4ec0-4405-a69f-4f1ef7830eb3" />
