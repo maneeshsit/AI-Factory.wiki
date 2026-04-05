@@ -108,5 +108,7 @@ Typical resource breakdowns will include:
 52. https://www.asus.com/motherboards-components/motherboards/workstation/pro-ws-wrx90e-sage-se/
 53. https://github.com/NVIDIA/NemoClaw
 54. https://docs.nvidia.com/nemoclaw/latest/
+55. https://pypi.org/project/llama-benchy/
+56. https://github.com/eugr/llama-benchy
 
 <img width="1096" height="355" alt="image" src="https://github.com/user-attachments/assets/ad759520-4ec0-4405-a69f-4f1ef7830eb3" />
