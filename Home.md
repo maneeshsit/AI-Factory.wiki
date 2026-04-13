@@ -110,5 +110,5 @@ Typical resource breakdowns will include:
 54. https://docs.nvidia.com/nemoclaw/latest/
 55. https://pypi.org/project/llama-benchy/
 56. https://github.com/eugr/llama-benchy
-
+57. https://docs.tinygrad.org/tinygpu/
 <img width="1096" height="355" alt="image" src="https://github.com/user-attachments/assets/ad759520-4ec0-4405-a69f-4f1ef7830eb3" />
