@@ -115,4 +115,5 @@ Typical resource breakdowns will include:
 59. https://github.com/NVIDIA/DCGM
 60. https://github.com/NVIDIA/gpu-usage-monitor
 61. https://www.amd.com/en/products/processors/desktops/ryzen/ryzen-ai-halo.html
+62. https://nvidia.github.io/daqiri/
 <img width="1096" height="355" alt="image" src="https://github.com/user-attachments/assets/ad759520-4ec0-4405-a69f-4f1ef7830eb3" />
