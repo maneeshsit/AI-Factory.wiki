@@ -117,4 +117,5 @@ Typical resource breakdowns will include:
 61. https://www.amd.com/en/products/processors/desktops/ryzen/ryzen-ai-halo.html
 62. https://nvidia.github.io/daqiri/
 63. https://github.com/NVIDIA/SkillSpector
+64. https://www.sglang.io/
 <img width="1096" height="355" alt="image" src="https://github.com/user-attachments/assets/ad759520-4ec0-4405-a69f-4f1ef7830eb3" />
