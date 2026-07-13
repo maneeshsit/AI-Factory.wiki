@@ -119,4 +119,5 @@ Typical resource breakdowns will include:
 63. https://github.com/NVIDIA/SkillSpector
 64. https://www.sglang.io/
 65. https://hermes-agent.nousresearch.com/
+66. https://github.com/JustVugg/colibri
 <img width="1096" height="355" alt="image" src="https://github.com/user-attachments/assets/ad759520-4ec0-4405-a69f-4f1ef7830eb3" />
