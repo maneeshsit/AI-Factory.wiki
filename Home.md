@@ -121,4 +121,7 @@ Typical resource breakdowns will include:
 65. https://hermes-agent.nousresearch.com/
 66. https://github.com/JustVugg/colibri
 67. https://jwpm.com.au/industrial-marketing-blog/the-neuromorphic-wedge-custom-akida-fabric-board-concept
+68. https://www.vmware.com/products/app-platform/tanzu
+69. https://www.vmware.com/products/app-platform/tanzu-data-intelligence
+70. https://www.vmware.com/products/app-platform/tanzu-spring
 <img width="1096" height="355" alt="image" src="https://github.com/user-attachments/assets/ad759520-4ec0-4405-a69f-4f1ef7830eb3" />
