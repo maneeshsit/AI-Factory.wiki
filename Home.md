@@ -124,4 +124,5 @@ Typical resource breakdowns will include:
 68. https://www.vmware.com/products/app-platform/tanzu
 69. https://www.vmware.com/products/app-platform/tanzu-data-intelligence
 70. https://www.vmware.com/products/app-platform/tanzu-spring
+71. https://www.intel.com/content/www/us/en/products/details/processors/ai-accelerators/gaudi.html
 <img width="1096" height="355" alt="image" src="https://github.com/user-attachments/assets/ad759520-4ec0-4405-a69f-4f1ef7830eb3" />
