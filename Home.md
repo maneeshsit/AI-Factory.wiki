@@ -126,4 +126,7 @@ Typical resource breakdowns will include:
 70. https://www.vmware.com/products/app-platform/tanzu-spring
 71. https://www.intel.com/content/www/us/en/products/details/processors/ai-accelerators/gaudi.html
 72. https://www.intel.com/content/www/us/en/content-details/833842/intel-gaudi-3-ai-accelerator-32-node-cluster-reference-design-white-paper.html
+73. https://arxiv.org/abs/2603.28052
+74. https://arxiv.org/abs/2607.20709
+75. https://arxiv.org/abs/2605.27922
 <img width="1096" height="355" alt="image" src="https://github.com/user-attachments/assets/ad759520-4ec0-4405-a69f-4f1ef7830eb3" />
