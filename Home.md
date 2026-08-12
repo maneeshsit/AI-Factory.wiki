@@ -129,4 +129,5 @@ Typical resource breakdowns will include:
 73. https://arxiv.org/abs/2603.28052
 74. https://arxiv.org/abs/2607.20709
 75. https://arxiv.org/abs/2605.27922
+76. https://docs.nvidia.com/sync/latest/index.html
 <img width="1096" height="355" alt="image" src="https://github.com/user-attachments/assets/ad759520-4ec0-4405-a69f-4f1ef7830eb3" />
