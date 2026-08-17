@@ -130,4 +130,5 @@ Typical resource breakdowns will include:
 74. https://arxiv.org/abs/2607.20709
 75. https://arxiv.org/abs/2605.27922
 76. https://docs.nvidia.com/sync/latest/index.html
+77. https://www.jetson-ai-lab.com/tutorials/live-vlm-webui/
 <img width="1096" height="355" alt="image" src="https://github.com/user-attachments/assets/ad759520-4ec0-4405-a69f-4f1ef7830eb3" />
