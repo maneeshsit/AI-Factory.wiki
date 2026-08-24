@@ -134,4 +134,5 @@ Typical resource breakdowns will include:
 78. https://developer.brainchip.com/symphony-community-akida-bundle/
 79. https://github.com/cuga-project
 80. https://www.ibm.com/docs/en/sovereign-core/1.1.0?topic=service-ai-agent-types
+81. https://superlinked.com/
 <img width="1096" height="355" alt="image" src="https://github.com/user-attachments/assets/ad759520-4ec0-4405-a69f-4f1ef7830eb3" />
