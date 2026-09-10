@@ -137,4 +137,5 @@ Typical resource breakdowns will include:
 81. https://superlinked.com/
 82. https://www.nvidia.com/en-us/ai/dynamo/
 83. https://ualinkconsortium.org/
+84. https://sparkrun.dev/
 <img width="1096" height="355" alt="image" src="https://github.com/user-attachments/assets/ad759520-4ec0-4405-a69f-4f1ef7830eb3" />
