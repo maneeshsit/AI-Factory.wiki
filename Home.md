@@ -141,4 +141,6 @@ Typical resource breakdowns will include:
 85. https://community.ibm.com/community/user/blogs/christopher-maestas/2026/05/30/cas-for-scale-system-6000
 86. https://github.com/PlatformLab/Homa
 87. https://www.huawei.com/en/news/2026/9/hc-lingqu-agent-ai
+88. https://developer.nvidia.com/networking/doca
+89. https://www.nvidia.com/en-us/networking/products/data-processing-unit/
 <img width="1096" height="355" alt="image" src="https://github.com/user-attachments/assets/ad759520-4ec0-4405-a69f-4f1ef7830eb3" />
