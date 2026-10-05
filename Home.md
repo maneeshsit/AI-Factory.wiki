@@ -144,4 +144,7 @@ Typical resource breakdowns will include:
 88. https://developer.nvidia.com/networking/doca
 89. https://www.nvidia.com/en-us/networking/products/data-processing-unit/
 90. https://developer.nvidia.com/blog/benchmarking-llm-inference-at-scale-with-aiperf/
+91. https://arxiv.org/abs/2504.17577
+92. https://tilelang.com/
+93. https://github.com/EdgeSDMF/Deviant-AI-Rig
 <img width="1096" height="355" alt="image" src="https://github.com/user-attachments/assets/ad759520-4ec0-4405-a69f-4f1ef7830eb3" />
