@@ -148,3 +148,5 @@ Typical resource breakdowns will include:
 92. https://tilelang.com/
 93. https://github.com/EdgeSDMF/Deviant-AI-Rig
 <img width="1096" height="355" alt="image" src="https://github.com/user-attachments/assets/ad759520-4ec0-4405-a69f-4f1ef7830eb3" />
+<img width="1200" height="1900" alt="RDS to Distributed Inference" src="https://github.com/user-attachments/assets/e3ec62ed-d86c-40a5-8770-23fa079309f0" />
+
