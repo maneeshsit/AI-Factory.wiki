@@ -152,6 +152,7 @@ Typical resource breakdowns will include:
 96. https://github.com/lyogavin/airllm
 97. https://github.com/NousResearch/DisTrO
 98. https://github.com/llm-d/llm-d
+99. https://www.ti.com/lit/an/snaa386/snaa386.pdf?ts=1791742010672&ref_url=https%253A%252F%252Fwww.youtube.com%252F
 <img width="1096" height="355" alt="image" src="https://github.com/user-attachments/assets/ad759520-4ec0-4405-a69f-4f1ef7830eb3" />
 <img width="1200" height="1900" alt="RDS - Distributed Inference" src="https://github.com/user-attachments/assets/a0f8b075-5339-45a3-b6e8-f235ee73f0b2" />
 
