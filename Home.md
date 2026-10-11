@@ -150,6 +150,7 @@ Typical resource breakdowns will include:
 94. https://learn.microsoft.com/en-us/windows-server/remote/remote-desktop-services/overview
 95. https://www.parallels.com/
 96. https://github.com/lyogavin/airllm
+97. https://github.com/NousResearch/DisTrO
 <img width="1096" height="355" alt="image" src="https://github.com/user-attachments/assets/ad759520-4ec0-4405-a69f-4f1ef7830eb3" />
 <img width="1200" height="1900" alt="RDS - Distributed Inference" src="https://github.com/user-attachments/assets/a0f8b075-5339-45a3-b6e8-f235ee73f0b2" />
 
