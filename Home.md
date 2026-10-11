@@ -1,4 +1,4 @@
-Welcome to the PCIe wiki!
+Welcome to the PCIe-CXL wiki!
 
 # Objective
 To enhance popular open-source AI tools—like run:ai, Parallax, vLLM, and Petals to natively support AI workloads that run on PCIe-CXL attached AI accelerator cards, enabling both inference, fine-tuning of large models and training scenarios allowing users to build their own AI accelerator hardware-agnostic AI Platforms.
