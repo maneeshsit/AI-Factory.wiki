@@ -1,7 +1,7 @@
 Welcome to the PCIe-CXL wiki!
 
 # Objective
-To enhance popular open-source AI tools—like run:ai, Parallax, vLLM, AirLLM, DisTrO, Ollama, and Petals to natively support AI workloads that run on PCIe-CXL attached AI accelerator cards, enabling both inference, fine-tuning of large models and training scenarios allowing users to build their own AI accelerator hardware-agnostic AI Platforms.
+To enhance popular open-source AI tools—like run:ai, Parallax, vLLM, AirLLM, DisTrO, Ollama, llm-d, and Petals to natively support AI workloads that run on PCIe-CXL attached AI accelerator cards, enabling both inference, fine-tuning of large models and training scenarios allowing users to build their own AI accelerator hardware-agnostic AI Platforms.
 Democratizing access to large language models, proving that accessible, high-performance LLM inference is achievable beyond centralized data centers and on the hardware, people already own. Thus, making Software-Defined AI Factories (SDAF) ubiquitous for inference and running Agentic AI workflows and other Edge use cases.
 
 
@@ -151,6 +151,7 @@ Typical resource breakdowns will include:
 95. https://www.parallels.com/
 96. https://github.com/lyogavin/airllm
 97. https://github.com/NousResearch/DisTrO
+98. https://github.com/llm-d/llm-d
 <img width="1096" height="355" alt="image" src="https://github.com/user-attachments/assets/ad759520-4ec0-4405-a69f-4f1ef7830eb3" />
 <img width="1200" height="1900" alt="RDS - Distributed Inference" src="https://github.com/user-attachments/assets/a0f8b075-5339-45a3-b6e8-f235ee73f0b2" />
 
