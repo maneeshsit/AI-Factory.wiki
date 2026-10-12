@@ -154,6 +154,7 @@ Typical resource breakdowns will include:
 98. https://github.com/llm-d/llm-d
 99. https://www.ti.com/lit/an/snaa386/snaa386.pdf?ts=1791742010672&ref_url=https%253A%252F%252Fwww.youtube.com%252F
 100. https://www.innodisk.com/en/products/dram-modules/cxl/cxl-add-in-card
+101. https://investor.marvell.com/news-events/press-releases/detail/1037/adding-and-replacing-marvell-unveils-second-generation-structera-x-industry-first-six-channel-cxl-3-2-memory-expanders-for-ai-inference
 <img width="1096" height="355" alt="image" src="https://github.com/user-attachments/assets/ad759520-4ec0-4405-a69f-4f1ef7830eb3" />
 <img width="462" height="675" alt="image" src="https://github.com/user-attachments/assets/6091e7af-5811-476a-a943-99824bfb0e96" />
 
