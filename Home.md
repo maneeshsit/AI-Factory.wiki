@@ -157,6 +157,7 @@ Typical resource breakdowns will include:
 101. https://investor.marvell.com/news-events/press-releases/detail/1037/adding-and-replacing-marvell-unveils-second-generation-structera-x-industry-first-six-channel-cxl-3-2-memory-expanders-for-ai-inference
 102. https://tmog.org/
 103. https://www.amd.com/en/solutions/data-center/networking.html
+104. https://www.amd.com/en/products/network-interface-cards/pensando.html
 <img width="1096" height="355" alt="image" src="https://github.com/user-attachments/assets/ad759520-4ec0-4405-a69f-4f1ef7830eb3" />
 <img width="462" height="675" alt="image" src="https://github.com/user-attachments/assets/6091e7af-5811-476a-a943-99824bfb0e96" />
 
