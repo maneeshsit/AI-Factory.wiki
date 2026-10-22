@@ -164,6 +164,11 @@ Typical resource breakdowns will include:
 108. https://research.ibm.com/publications/materials-design-of-phase-change-memory-for-analog-in-memory-computing-applications
 109. https://slurm.schedmd.com/overview.html
 110. https://servers.asus.com/products/servers/gpu-servers/XA-P2N-E2
+111. https://www.supermicro.com/en/products/motherboard/h13svw-nt
+112. https://www.asrockrack.com/minisite/EPYC8005/
+113. https://www.hpe.com/in/en/amd-epyc-processors-powering-hpe-proliant-servers.html
+114. https://www.nvidia.com/en-us/solutions/ai/agent-safety/
+115. https://www.amd.com/en/blogs/2026/advancing-vran-economics-with-amd-epyctm-8005-server-cpus.html
 <img width="1096" height="355" alt="image" src="https://github.com/user-attachments/assets/ad759520-4ec0-4405-a69f-4f1ef7830eb3" />
 <img width="462" height="675" alt="image" src="https://github.com/user-attachments/assets/6091e7af-5811-476a-a943-99824bfb0e96" />
 
