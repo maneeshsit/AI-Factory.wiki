@@ -172,7 +172,7 @@ Typical resource breakdowns will include:
 116. https://www.nvidia.com/en-in/networking/products/infiniband/quantum-x800/
 117. https://www.gigabyte.com/in/Enterprise/GPU-Server/G494-ZB4-AAP2
 <img width="1096" height="355" alt="image" src="https://github.com/user-attachments/assets/ad759520-4ec0-4405-a69f-4f1ef7830eb3" />
-<img width="1417" height="762" alt="image" src="https://github.com/user-attachments/assets/987b0c75-e33b-435a-b8e3-dd2f1d397f79" />
+<img width="1002" height="557" alt="image" src="https://github.com/user-attachments/assets/5c5c9719-51db-4d3a-bbdb-ef0ba7a9e91a" />
 <img width="462" height="675" alt="image" src="https://github.com/user-attachments/assets/6091e7af-5811-476a-a943-99824bfb0e96" />
 
 
