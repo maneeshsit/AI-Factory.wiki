@@ -170,6 +170,7 @@ Typical resource breakdowns will include:
 114. https://www.nvidia.com/en-us/solutions/ai/agent-safety/
 115. https://www.amd.com/en/blogs/2026/advancing-vran-economics-with-amd-epyctm-8005-server-cpus.html
 116. https://www.nvidia.com/en-in/networking/products/infiniband/quantum-x800/
+117. https://www.gigabyte.com/in/Enterprise/GPU-Server/G494-ZB4-AAP2
 <img width="1096" height="355" alt="image" src="https://github.com/user-attachments/assets/ad759520-4ec0-4405-a69f-4f1ef7830eb3" />
 <img width="462" height="675" alt="image" src="https://github.com/user-attachments/assets/6091e7af-5811-476a-a943-99824bfb0e96" />
 
