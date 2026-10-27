@@ -179,6 +179,7 @@ Typical resource breakdowns will include:
 123. https://metaflow.org/
 124. https://www.nvidia.com/en-in/autonomous-machines/embedded-systems/jetson-thor/
 125. https://mikrotik.com/
+126. https://max.modular.com/
 <img width="1096" height="355" alt="image" src="https://github.com/user-attachments/assets/ad759520-4ec0-4405-a69f-4f1ef7830eb3" />
 <img width="1002" height="557" alt="image" src="https://github.com/user-attachments/assets/5c5c9719-51db-4d3a-bbdb-ef0ba7a9e91a" />
 <img width="1172" height="647" alt="image" src="https://github.com/user-attachments/assets/bbbad8bb-84c1-4e92-9f0b-9c573af95dd7" />
