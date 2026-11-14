@@ -185,7 +185,7 @@ Typical resource breakdowns will include:
 129. https://www.nvidia.com/en-us/ai-data-science/products/nemo/
 130. https://arxiv.org/abs/2601.07055
 131. https://github.com/facebookresearch/drzero
-132. https://wici.ai/
+132. https://wici.ai/article/running-800b-models-with-inferssd
 133. https://research.google/blog/turboquant-redefining-ai-efficiency-with-extreme-compression/
 134. https://www.nvidia.com/en-in/data-center/lpx/
 135. https://lmstudio.ai/
