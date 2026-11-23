@@ -6,7 +6,8 @@ Democratizing access to large language models, proving that accessible, high-per
 
 
 ## Problem Statement
-Many open-source AI platforms and workflows lack streamlined support for AI acceleration via PCIe-CXL connected hardware, limiting performance and flexibility for modern hardware setups.
+Today’s AI hardware ecosystem is fragmented, yet most all-in-one software suites support only a narrow slice of it. Support for 
+NVIDIA, AMD, Intel and Qualcomm NPUs, ASICs, FPGAs, and neuromorphic accelerators is typically limited or missing entirely.
 
 ## Proposed Solution
 Extend codebases of tools such as run:ai (and similar FOSS projects) to integrate with PCIe-CXL based AI accelerator cards, providing both efficient inference and training capabilities through hardware and software level enhancements, leveraging NIST's AI Risk Management Framework.
