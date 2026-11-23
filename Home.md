@@ -12,7 +12,7 @@ NVIDIA, AMD, Intel and Qualcomm NPUs, ASICs, FPGAs, and neuromorphic accelerator
 ## Proposed Solution
 This open-source software helps organizations fine-tune, deploy, and optimize large language, multimodal models (LLM, LMM) inference and Agentic AI workloads with greater efficiency and lower total cost of ownership (TCO).
 
-By running on heterogeneous, PCIe-based AI accelerators, it supports both inference and training on-premises and at the edge, reducing total cost of ownership while improving return on investment and ensures full control over data to deliver a straightforward platform with predictable, transparent, and controllable economics (tokenomics)
+By running on heterogeneous, PCIe-based AI accelerators, it supports both inference and training on-premises and at the edge, reducing total cost of ownership while improving return on investment and ensures full control over data to deliver a straightforward platform with predictable, transparent, and controllable economics (tokenomics).
 
 ## Value Proposition
 * Hardware-agnostic compatibility: Leverages rapid communication via PCIe-CXL to improve performance across various AI card platforms. 
