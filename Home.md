@@ -6,8 +6,7 @@ Democratizing access to large language models, proving that accessible, high-per
 
 
 ## Problem Statement
-Today’s AI hardware ecosystem is fragmented, yet most all-in-one software suites support only a narrow slice of it. Support for 
-NVIDIA, AMD, Intel and Qualcomm NPUs, ASICs, FPGAs, and neuromorphic accelerators is typically limited or missing entirely.
+Today’s AI hardware accelerators ecosystem is fragmented, yet most all-in-one software suites support only a narrow slice of it. Support for CPUs, GPUs, NPUs, ASICs, FPGAs, Neuromorphic and Photonic AI accelerators from various suppliers is typically limited or missing entirely.
 
 ## Proposed Solution
 This open-source software helps organizations fine-tune, deploy, and optimize large language, multimodal models (LLM, LMM) inference and Agentic AI workloads with greater efficiency and lower total cost of ownership (TCO).
