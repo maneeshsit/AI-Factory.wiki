@@ -200,6 +200,7 @@ Typical resource breakdowns will include:
 142. https://www.asteralabs.com/products/leo-smart-memory-controllers/
 143. https://www.penguinsolutions.com/en-us/resources/tours/memoryai-kv-cache-server
 144. https://www.penguinsolutions.com/en-us/products/smart-modular-cxl-based-solutions
+145. https://github.com/Niko1221/Strata
 <img width="1096" height="355" alt="image" src="https://github.com/user-attachments/assets/ad759520-4ec0-4405-a69f-4f1ef7830eb3" />
 <img width="1002" height="557" alt="image" src="https://github.com/user-attachments/assets/5c5c9719-51db-4d3a-bbdb-ef0ba7a9e91a" />
 <img width="1172" height="647" alt="image" src="https://github.com/user-attachments/assets/bbbad8bb-84c1-4e92-9f0b-9c573af95dd7" />
